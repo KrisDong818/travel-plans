@@ -1366,19 +1366,30 @@
     // 1. URL 加 ?k=YOUR_KEY 参数（如 https://xxx.github.io/.../x.html?k=YOUR_KEY）
     // 2. localStorage 设置 amap_web_key（持久化，一次设置永久）
     // 3. 空 → 地图降级为文字版行程
+    // 安全密钥（JS API 2.0）：?sc=SECURITY_CODE 或 localStorage amap_web_security_code
     (function injectAmapKey() {
-      if (window.AMAP_KEY) return;  // 已注入
+      if (window.AMAP_KEY) { injectSecurityCode(); return; }  // 已注入
       // 1. URL 参数 ?k=KEY
       const urlKey = new URLSearchParams(location.search).get('k');
-      if (urlKey) { window.AMAP_KEY = urlKey; return; }
+      if (urlKey) { window.AMAP_KEY = urlKey; injectSecurityCode(); return; }
       // 2. localStorage
       try {
         const lsKey = localStorage.getItem('amap_web_key');
-        if (lsKey) { window.AMAP_KEY = lsKey; return; }
+        if (lsKey) { window.AMAP_KEY = lsKey; injectSecurityCode(); return; }
       } catch (e) {}
       // 3. 空（地图降级文字版）
       window.AMAP_KEY = "";
     })();
+    function injectSecurityCode() {
+      // 高德 JS API 2.0：配置了安全密钥的 Key 必须在地图脚本加载前设置 _AMapSecurityConfig
+      if (window._AMapSecurityConfig) return;
+      const sc = new URLSearchParams(location.search).get('sc');
+      if (sc) { window._AMapSecurityConfig = { securityJsCode: sc }; return; }
+      try {
+        const lsSc = localStorage.getItem('amap_web_security_code');
+        if (lsSc) { window._AMapSecurityConfig = { securityJsCode: lsSc }; }
+      } catch (e) {}
+    }
     window.tripData = {
   "$schema": "https://squirrelsong5.github.io/travel-planner-skill/trip.schema.json",
   "amap_key": "",
