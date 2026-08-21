@@ -1,0 +1,335 @@
+{
+  "$schema": "https://squirrelsong5.github.io/travel-planner-skill/schemas/tripData.schema.json",
+  "amap_key": "0dd62186318f1eef98447b5d0acf4d23",
+  "trip_name": "Shanghai 二次元一日游（9:00锐桥站出发）",
+  "date_range": "2026-08-21",
+  "n_days": "1",
+  "city": "上海",
+  "summary": "从虹桥站出发的成都模式二次元主题一日游：静安大悦城（二次元核心商城）→ 正大广场（浦东谷子嘉年华）→ 第一百货（30+谷店），全程地铁，人均 30-80 的日料与甜品穿插。",
+  "weather_plan": "夏季炎热，室内商城为主；午后注意补水，谷子嘉年华人多需错峰",
+  "party_size": "2",
+  "budget_summary": {
+    "transport": "地铁~16元/人",
+    "food": "~120元/人",
+    "shopping": "视个人，谷子周边",
+    "note": "二次元购物预算弹性大，可自填"
+  },
+  "hotel": {
+    "name": "上海虹桥站（一日往返起点）",
+    "lng": 121.320081,
+    "lat": 31.193964,
+    "note": "day trip当日往返，以虹桥站为锚点"
+  },
+  "trip_center": [
+    121.45,
+    31.23
+  ],
+  "deleted": [],
+  "prebook": [],
+  "days": [
+    {
+      "day": 1,
+      "date": "2026-08-21",
+      "weekday": "周五",
+      "region": "静安 / 陆家嘴 / 南京东路",
+      "theme": "二次元商城 + 谷子嘉年华 + 谷店扫街",
+      "weather": "多云 29℃",
+      "weather_emoji": "⛅",
+      "center": [
+        121.47,
+        31.24
+      ],
+      "zoom": 13,
+      "pois": [
+        {
+          "idx": 1,
+          "time": "09:00",
+          "name": "上海虹桥站",
+          "cat": "transport-hub",
+          "lng": 121.320081,
+          "lat": 31.193964,
+          "duration_min": 0,
+          "note": "行程起点与终点，全程地铁往返",
+          "why": "广铁枢纽，地铁 2/10/17 号线全覆盖",
+          "price": {
+            "min": 0,
+            "max": 0,
+            "currency": "CNY",
+            "unit": "free",
+            "quantity": 1,
+            "total_min": 0,
+            "total_max": 0,
+            "label": "起点",
+            "source": "computed",
+            "source_ref": "起点"
+          },
+          "slot_costs": [
+            {
+              "label": "地铁到静安大悦城",
+              "price": {
+                "min": 5,
+                "max": 5,
+                "currency": "CNY",
+                "unit": "per_person",
+                "quantity": 2,
+                "total_min": 10,
+                "total_max": 10,
+                "label": "地铁",
+                "source": "amap-rest-api",
+                "source_ref": "高德公交/地铁规划 51分钟 5元"
+              }
+            }
+          ]
+        },
+        {
+          "idx": 2,
+          "time": "10:00",
+          "name": "静安大悦城",
+          "cat": "shopping",
+          "lng": 121.4721,
+          "lat": 31.243689,
+          "duration_min": 150,
+          "note": "沪上二次元核心地标：北座7楼动漫游戏周边店（JUST GOODS/GOODS LOVE/三丽鸥/PM TOYS），北座八吉岛 i-LAND、摩坊166，南座IP快闪集群，常有动漫主题展与限定谷子",
+          "why": "二次元浓度最高，全品类一站式买谷",
+          "price": {
+            "min": 0,
+            "max": 0,
+            "currency": "CNY",
+            "unit": "free",
+            "quantity": 1,
+            "total_min": 0,
+            "total_max": 0,
+            "label": "逛商场",
+            "source": "computed",
+            "source_ref": "商场免费"
+          },
+          "slot_costs": [
+            {
+              "label": "谷子/周边",
+              "price": {
+                "min": 50,
+                "max": 500,
+                "currency": "CNY",
+                "unit": "per_person",
+                "quantity": 2,
+                "total_min": 100,
+                "total_max": 1000,
+                "label": "谷子",
+                "source": "user-flex",
+                "source_ref": "自填预算"
+              }
+            }
+          ]
+        },
+        {
+          "idx": 3,
+          "time": "12:30",
+          "name": "味千拉面（人广迪美店）",
+          "cat": "jp-food",
+          "lng": 121.475213,
+          "lat": 31.228827,
+          "duration_min": 45,
+          "note": "日式拉面连锁，人均44元，评分4.2；迪美购物中心 B1 层",
+          "why": "人均44符合30-80预算，日料快速解决午餐",
+          "price": {
+            "min": 44,
+            "max": 60,
+            "currency": "CNY",
+            "unit": "per_person",
+            "quantity": 2,
+            "total_min": 88,
+            "total_max": 120,
+            "label": "午餐",
+            "source": "amap-rest-api",
+            "source_ref": "高德POI人均44"
+          },
+          "slot_costs": [
+            {
+              "label": "午餐",
+              "price": {
+                "min": 44,
+                "max": 60,
+                "currency": "CNY",
+                "unit": "per_person",
+                "quantity": 2,
+                "total_min": 88,
+                "total_max": 120,
+                "label": "午餐",
+                "source": "amap-rest-api",
+                "source_ref": "味千拉面人均44"
+              }
+            }
+          ]
+        },
+        {
+          "idx": 4,
+          "time": "14:00",
+          "name": "正大广场（浦东谷子嘉年华）",
+          "cat": "event",
+          "lng": 121.49917,
+          "lat": 31.236752,
+          "duration_min": 150,
+          "note": "2026上海之夏浦东谷子嘉年华主会场，正大广场 1/3/4 楼整层，国风焕新、谷力全开主题，三大沉浸式次元空间，线下首发限定官方谷子",
+          "why": "当期线下快闪活动主会场，限定谷子首发",
+          "price": {
+            "min": 0,
+            "max": 0,
+            "currency": "CNY",
+            "unit": "free",
+            "quantity": 1,
+            "total_min": 0,
+            "total_max": 0,
+            "label": "嘉年华",
+            "source": "computed",
+            "source_ref": "商圈活动免费入场"
+          },
+          "slot_costs": [
+            {
+              "label": "限定谷子",
+              "price": {
+                "min": 100,
+                "max": 500,
+                "currency": "CNY",
+                "unit": "per_person",
+                "quantity": 2,
+                "total_min": 200,
+                "total_max": 1000,
+                "label": "限定谷",
+                "source": "user-flex",
+                "source_ref": "线下快闪自填"
+              }
+            }
+          ]
+        },
+        {
+          "idx": 5,
+          "time": "16:30",
+          "name": "第一百货商业中心（C馆谷店）",
+          "cat": "shopping",
+          "lng": 121.474912,
+          "lat": 31.23554,
+          "duration_min": 120,
+          "note": "南京东路830号，C馆 30+ 常驻谷店，节假日有市集；B6层牛New寿喜烧可作晚餐备选",
+          "why": "谷店密度高，逛街同时可晚餐",
+          "price": {
+            "min": 0,
+            "max": 0,
+            "currency": "CNY",
+            "unit": "free",
+            "quantity": 1,
+            "total_min": 0,
+            "total_max": 0,
+            "label": "逛商场",
+            "source": "computed",
+            "source_ref": "商场免费"
+          },
+          "slot_costs": [
+            {
+              "label": "甜品",
+              "price": {
+                "min": 33,
+                "max": 66,
+                "currency": "CNY",
+                "unit": "per_person",
+                "quantity": 2,
+                "total_min": 66,
+                "total_max": 132,
+                "label": "甜品",
+                "source": "amap-rest-api",
+                "source_ref": "BUTTERFUL人均45/双喜老铺人均33/达可芮人均43/米仓人均66"
+              }
+            }
+          ]
+        },
+        {
+          "idx": 6,
+          "time": "19:00",
+          "name": "上海虹桥站（返程）",
+          "cat": "transport-hub",
+          "lng": 121.320081,
+          "lat": 31.193964,
+          "duration_min": 0,
+          "note": "地铁返程，42分钟回到锐桥站，21:00 前到达上车",
+          "why": "当日往返终点",
+          "price": {
+            "min": 5,
+            "max": 5,
+            "currency": "CNY",
+            "unit": "per_person",
+            "quantity": 2,
+            "total_min": 10,
+            "total_max": 10,
+            "label": "地铁返回",
+            "source": "computed",
+            "source_ref": "高德公交/地铁规划 42分钟 5元"
+          },
+          "slot_costs": []
+        }
+      ],
+      "transports": [
+        {
+          "from_idx": 0,
+          "to_idx": 1,
+          "mode": "walking",
+          "duration_min": 1,
+          "description": "步行 酒店 → 上海虹桥站（约 1 分钟）",
+          "distance_m": 1,
+          "path": [
+            [
+              121.320128,
+              31.193131
+            ],
+            [
+              121.320128,
+              31.193131
+            ]
+          ],
+          "source": "amap-rest-api",
+          "fare": {
+            "min": 0.0,
+            "max": 0.0,
+            "currency": "CNY",
+            "unit": "free",
+            "quantity": 1,
+            "total_min": 0.0,
+            "total_max": 0.0,
+            "label": "步行",
+            "source": "computed",
+            "source_ref": "零元交通"
+          }
+        },
+        {
+          "from_idx": 6,
+          "to_idx": 0,
+          "mode": "walking",
+          "duration_min": 1,
+          "description": "步行 上海虹桥站（返程） → 酒店（约 1 分钟）",
+          "distance_m": 1,
+          "path": [
+            [
+              121.320128,
+              31.193131
+            ],
+            [
+              121.320128,
+              31.193131
+            ]
+          ],
+          "source": "amap-rest-api",
+          "fare": {
+            "min": 0.0,
+            "max": 0.0,
+            "currency": "CNY",
+            "unit": "free",
+            "quantity": 1,
+            "total_min": 0.0,
+            "total_max": 0.0,
+            "label": "步行",
+            "source": "computed",
+            "source_ref": "零元交通"
+          }
+        }
+      ]
+    }
+  ]
+}
